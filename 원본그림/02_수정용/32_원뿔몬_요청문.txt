@@ -1,0 +1,23 @@
+[Reference]
+- Attachment 1: frame 01 (idle) of the Ikkakumon sprite sheet. Design, size, pose and pixel-style reference. Frame 02 is made by copying this image exactly and changing only what is listed under [Change in 02].
+
+Draw ONE frame 02 (walk) that pairs with Attachment 1.
+The game alternates frames 01 and 02 every 0.3 seconds as a 2-frame walk. The game moves the whole sprite, so the feet never move. Only the head nods down slightly.
+
+[Change in 02]
+- Head nod: the whole head (horn, bangs, eyes, dark eye area, muzzle, nose, tusks and whiskers together as one block) moves straight DOWN by 1/8 of the head height, and tilts forward (toward screen-left) by about 5 degrees. The head is moved as it is, not redrawn: same size, same shape, same eye size and color, same horn length and angle relative to the head, same tusk length.
+- The whiskers follow the head and hang down a little more at their tips.
+- The fur on the neck and top of the shoulders under the head compresses slightly to follow the head. Nothing else changes.
+
+[Do not change]
+- The head is not pushed forward, not raised, not turned toward the viewer, not enlarged.
+- Eyes stay open, same size and shape as frame 01. Mouth stays closed. No new expression.
+- Body size, chest, back outline, rear fur mass, both front feet, all red claws (four per front foot), ground contact and foot height: exactly the same as Attachment 1. No lifted feet, no stepping, no crouching.
+- Same character: same head size, body height and proportions as Attachment 1.
+- Design, colors, shading.
+
+[Format]
+- Same canvas size as Attachment 1, same position, same ground line.
+- Same pixel-art style as Attachment 1 (visible pixels, black 1px outline, same shading steps). Do not switch to smooth illustration lines or thick cartoon lines.
+- Transparent background: output a PNG with an alpha channel. Do not paint a gray/white checkerboard. Everything outside the character outline fully transparent, no semi-transparent fringe.
+- No shadows, text, numbers or effects.
