@@ -1,0 +1,22 @@
+[Reference]
+- Attachment 1: frame 01 (idle) of the Frigimon sprite sheet. Design, size, pose and pixel-style reference. Frame 02 is made from this image, changing only what is listed under [Change in 02].
+
+Draw ONE frame 02 (walk) that pairs with Attachment 1.
+The game alternates frames 01 and 02 every 0.3 seconds as a 2-frame walk. The game moves the whole sprite, so the feet never move. In 02 the soft round snow body bounces: it squashes down onto the feet. Alternating 01 and 02 should look like a heavy round snowman bouncing along. The arms do not swing.
+
+[Change in 02]
+- Squash bounce: everything above the legs (head, ears, face, round body with the buttons, and both arms together with the body) moves straight down by about 1/10 of the total height of Attachment 1, and the round belly squashes: about 1/10 shorter and about 1/12 wider on each side, like a soft snowball pressed down. The head stays round and the same size, sitting lower and directly on the body.
+- The short legs get correspondingly shorter (pressed into the body); the big round feet stay exactly where they are.
+- Both arms keep exactly the same shape, length and hanging angle as Attachment 1; they only move down together with the shoulders. Hands stay at the same distance from the body, no swing forward or back.
+
+[Do not change]
+- Face: same small black eyes with highlights, same nose, same size and same position on the head. Eyes stay open. The face is the same drawing as Attachment 1, only moved down with the head. No new expression, no blush.
+- The two red buttons: same size and color, still in a vertical line in the middle of the chest, moving down with the body.
+- Both feet: pixel-identical to Attachment 1, same position, same ground line, same foot size. No lifted foot, no stepping.
+- Same character: same head size, same arm and hand size, same colors, same white body with pale icy-blue shading, same brightness. Do not brighten or smooth the image.
+
+[Format]
+- Same canvas size as Attachment 1, same position, same ground line.
+- Same pixel-art style as Attachment 1 (visible pixels, black 1px outline, same shading steps). Do not switch to smooth illustration lines or thick cartoon lines.
+- Transparent background: output a PNG with an alpha channel. Do not paint a gray/white checkerboard. Everything outside the character outline fully transparent, everything inside fully opaque, no semi-transparent fringe. Keep the white body fully opaque (it is white snow, not background).
+- No shadows, text, numbers, snow or effects.

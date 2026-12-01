@@ -1,0 +1,24 @@
+[Reference]
+- Attachment 1: frame 01 (idle) of the Leomon sprite sheet. Design, size, pose and pixel-style reference. Frame 02 is made by copying this image exactly and changing only what is listed under [Change in 02].
+
+Draw ONE frame 02 (walk) that pairs with Attachment 1.
+The game alternates frames 01 and 02 every 0.3 seconds as a 2-frame walk. The game moves the whole sprite, so the feet never move. Only the mane, both arms and the tail swing.
+
+[Change in 02]
+- Mane: the outer spiky clumps of the golden mane (the clumps behind the head, over the shoulders and on the back) sway back toward screen-right by about the width of one clump, and their tips flick up a little. The beard clumps under the chin sway back by half a clump. The face itself is not part of the mane and does not move.
+- Far arm (the bare arm on the screen-left side): swings FORWARD from the shoulder, so the fist moves toward screen-left and slightly up by about one fist width. Same arm length, thickness and fist size; the shoulder stays where it is.
+- Near arm (the strapped arm on the screen-right side): swings BACK from the shoulder so the fist moves toward screen-right by about one fist width. Same straps, studs and band.
+- Tail: the tuft at the tip swings back toward screen-right by about one tuft width.
+
+[Do not change]
+- Face pixel-identical to Attachment 1: muzzle, nose, eyes, ears, eye color and position. The head is not moved, tilted, enlarged or redrawn.
+- Eyes stay open, same size and shape as frame 01. Mouth stays closed. No new expression.
+- Necklace, chest, abs, belt, sword (horizontal, hilt with ring at the left hip), pants with X lacing, ankle belts, golden ankle tufts, both feet and black claws, ground contact and foot height: exactly the same as Attachment 1. No lifted feet, no stepping, no crouching.
+- Same character: same head size, body height and proportions as Attachment 1.
+- Design, colors, shading.
+
+[Format]
+- Same canvas size as Attachment 1, same position, same ground line.
+- Same pixel-art style as Attachment 1 (visible pixels, black 1px outline, same shading steps). Do not switch to smooth illustration lines or thick cartoon lines.
+- Transparent background: output a PNG with an alpha channel. Do not paint a gray/white checkerboard. Everything outside the character outline fully transparent, no semi-transparent fringe.
+- No shadows, text, numbers or effects.
