@@ -2,6 +2,7 @@
 사용 (프로젝트 루트에서): python 원본그림/_도구/import_zip.py <zip> <폴더이름> [톤단계 0/0.5/1/2] [wide]
 - wide: 옆으로 넓은 디지몬. 키만 96에 맞추고 가로는 필요한 만큼 넓힘 (게임은 높이 기준으로 확대하므로 그대로 동작)
 - zip 안 PNG 12장 (original_size 폴더가 있으면 그것만) 을 같은 배율로 96x96에 맞춤 (발은 맨 아래, 반투명 없음)
+- 02는 01의 발 위치에 맞춰 좌우로 옮김 (foot_align.py)
 - 톤 0: resource/디지몬/<이름>/ 에 바로 저장
 - 톤 1·2: 원본그림/<이름>/톤다운전_96칸/ 에 원본, resource/디지몬/<이름>/ 에 톤다운본
 - zip은 원본그림/<이름>/누끼_원본.zip 으로 옮김 (있던 것은 덮어씀), 목업 다시 생성"""
@@ -34,6 +35,11 @@ for r in src:
     a = f.getchannel('A'); b = a.getbbox()
     assert b[3] == C and not sum(a.histogram()[1:255])     # 발은 맨 아래, 반투명 없음
     frames.append(f)
+
+from foot_align import best_shift, moved   # 02를 01 발 위치에 맞춤 (칸마다 가운데 정렬이라 폭 넓은 02가 밀림)
+fs = best_shift(frames[0], frames[1])[0]
+if fs:
+    frames[1] = moved(frames[1], fs); print('02 발 맞춤', fs, '화소')
 
 def toned(im):
     s_k, v_k = {0.5: (0.975, 0.93), 1: (0.95, 0.86), 2: (0.90, 0.74)}[tone]
