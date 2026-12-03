@@ -8,12 +8,14 @@ metadata:
   modified: 2026-12-02T00:00:00.000Z
 ---
 
-2026-12-02 기준. 진화표 88/122(유아기·유년기·성장기 끝, 성숙기·완전체 진행 중). 디지몬별 상세 경위(시도 횟수, 사용자 결정 이유)는 `_claude_규칙/진행기록_상세.md`에 보관 — 필요할 때만 읽는다(매 턴 읽히지 않게 이 파일은 짧게 유지, 사용자 요청 2026-12-02).
+2026-12-03 기준. 진화표 90/122(유아기·유년기·성장기 끝, 성숙기·완전체 진행 중). 디지몬별 상세 경위(시도 횟수, 사용자 결정 이유)는 `_claude_규칙/진행기록_상세.md`에 보관 — 필요할 때만 읽는다(매 턴 읽히지 않게 이 파일은 짧게 유지, 사용자 요청 2026-12-02).
 
 기준 문서: `디지몬_진화시스템_통합개편안_v2.8.md`(122종). 한국어 이름은 국내판(나무위키) — 예: Pyocomon=어니몬, Tanemon=시드몬, Drimogemon=두리몬.
 
 ## 지금 대기 중
 - 유니몬·도베르몬·모야몬 외 분석 세션이 만든 프롬프트들(`gpt분석/claude/`): 시트 대기. 모야몬 04는 고드름 몽둥이를 듦(빼려면 빈손으로).
+- 엔젤우몬 3차 화풍으로 리뉴얼(사용자 2026-12-03, 이전 인간형 시트가 너무 SD): 엔젤몬·홀리엔젤몬·세라피몬·데블몬(새)·오메가몬·크레스가루몬·마왕몬·베놈묘티스몬. 레오몬 시리즈·나머지 저장된 인간형은 그대로. **02만이 아니라 12칸 시트 전체를 새로 뽑음**(비율이 바뀌어 칸 하나만 바꾸면 튐). 통과하면 누끼 zip으로 같은 폴더에 덮어쓰되, 덮기 전에 예전 시트·zip·96칸을 다른 이름으로 보관하고 배율은 목업 보고 새로 정함. 프롬프트는 `gpt분석/claude/<이름>/`에 준비됨. 순서 추천: 엔젤몬→홀리엔젤몬→세라피몬→데블몬→오파니몬→크레스가루몬·오메가몬·마왕몬·베놈묘티스몬.
+- 시트 통과·누끼 zip 대기: 엔젤우몬(3차, `원본그림/angewomon/시트_원본.webp`, 02 날개 접힘이 커서 저장 후 부츠 기준 발 위치 따로 확인), 아트라캅테리몬(적색)(시트 `원본그림/atlurkabuterimon_red/시트_원본.webp`).
 - 오메가몬 Alter-S(새): **보류**(팔 끝 용머리가 계속 상자처럼 나옴, 쉬운 종부터 하고 나중에).
 - 아구몬(옛 48칸)·시라몬(01·03~12 몸 안 구멍 154화소, 누끼 zip 다시 필요).
 - 새 그림은 아직 게임(`pet.pyw`)에 연결 안 됨. 연결할 때: 목업 `stage_mockup.py`의 SIZE_NEW 배율(0.5~1.45)을 pet.pyw에도 넣고 축소도 지원해야 함, 메탈콩알몬 KEEP_SIZE, 가로 96 넘는 `wide` 그림이 펫 창(W=77)에서 잘리는지 확인, 옛 번호 파일(깜몬·코로몬·아구몬·메탈그레이몬 등 같은 폴더) 정리.
@@ -23,8 +25,8 @@ metadata:
 - 유년기: 토코몬 tokomon 0 · 코로몬(새) koromon 0 · 야옹몬 nyaromon 0 ×0.8 · 둥실몬 pukamon 0 · 어니몬 pyocomon 0 · 모티몬 mochimon 0 ×0.85 · 시드몬 tanemon 0
 - 성장기: 파닥몬 patamon 0 · 아구몬(새) agumon 0.5 · 에렉몬 elecmon 0.5 · 쉬라몬 gomamon 0 · 플롯트몬 plotmon 0 ×0.85 · 피요몬 piyomon 0 · 텐타몬 tentomon 0.5 · 팔몬 palmon 0
 - 성숙기: 엔젤몬 angemon 0 ×1.3 · 데블몬(새) devimon 0.5 ×1.3 · 가트몬 tailmon 0 · 원뿔몬 ikkakumon 0 ×1.35 · 캅테리몬 kabuterimon 0.5 ×1.3 · 버드라몬 birdramon 0 ×1.3 · 니드몬 togemon 0.5 ×1.3 · 레오몬 leomon 0.5 ×1.3 · 두리몬 drimogemon 0 ×1.3 · 블랙가트몬 blacktailmon 0 · 눈사람몬 yukidarumon 0 ×1.3 · 도베르몬 dobermon 0 ×1.3 · 가루몬(흑) garurumon_black 0 ×1.45
-- 완전체: 메탈그레이몬(새) metalgreymon 0.5 · 메탈그레이몬(청·새) metalgreymon_blue 0.5 · 워가루몬(흑) weregarurumon_black 0 · 나이트몬 knightmon 0 · 아이스레오몬 iceleomon 0 · 맘몬 mammothmon 0.5 ×1.4 · 에테몬 etemon 0.5
-- 궁극체: 크레스가루몬 cresgarurumon 0.5 · 오메가몬 omegamon 0 · 메탈가루몬(흑) metalgarurumon_black 0 · 킹에테몬 kingetemon 0.5 · 메탈에테몬 metaletemon 0
+- 완전체: 메탈그레이몬(새) metalgreymon 0.5 · 메탈그레이몬(청·새) metalgreymon_blue 0.5 · 워가루몬(흑) weregarurumon_black 0 · 나이트몬 knightmon 0 · 아이스레오몬 iceleomon 0 · 맘몬 mammothmon 0.5 ×1.4 · 에테몬 etemon 0.5 · 홀리엔젤몬 holyangemon 0
+- 궁극체: 크레스가루몬 cresgarurumon 0.5 · 오메가몬 omegamon 0 · 메탈가루몬(흑) metalgarurumon_black 0 · 킹에테몬 kingetemon 0.5 · 메탈에테몬 metaletemon 0 · 헤라클레스캅테리몬 herculeskabuterimon 0.5
 - (이 표 밖 이전 종들: 가루몬·워가루몬·블리츠그레이몬(새) 등은 `stage_mockup.py` NEW·SIZE_NEW가 기준)
 
 ## 종별로 남겨 둘 결정 (다시 그릴 때 필요)
