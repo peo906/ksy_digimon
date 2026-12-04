@@ -18,7 +18,7 @@ HAVE = {
     '스컬맘몬': 'skullmammon', '파워드라몬': 'mugendramon', '반쵸콩알몬': 'banchomamemon',
     '메탈시드라몬': 'metalseadramon', '신퍼펫몬': 'shinmonzaemon', '메탈가루몬': 'metalgarurumon',
     '리리스몬': 'lilithmon', '마왕몬': 'demon', '베놈묘티스몬': 'venomvamdemon', '볼트몬': 'boltmon',
-    '오메가몬 Alter-S': 'omegamon_alter_s', '오메가몬 즈왈트': 'omegamon_zwart', '아트라캅테리몬': 'atlurkabuterimon_red', '격투레오몬': 'grappleomon', '반쵸레오몬': 'bancholeomon', '안드로몬': 'andromon', '하이안드로몬': 'hiandromon', '쥬드몬': 'zudomon', '케르베로스몬': 'cerberumon', '아누비스몬': 'anubimon', '바이킹몬': 'vikemon', '릴리몬': 'lilimon', '로제몬': 'rosemon', '플루토몬': 'plutomon', '가루다몬': 'garudamon', '케루비몬(선)': 'cherubimon_virtue', '크레스가루몬': 'cresgarurumon', '오메가몬': 'omegamon', '야옹몬': 'nyaromon', '둥실몬': 'pukamon', '어니몬': 'pyocomon', '모티몬': 'mochimon', '시드몬': 'tanemon', '하얀몬': 'yukimibotamon', '피치몬': 'pichimon', '새싹몬': 'nyokimon', '뽀글몬': 'bubbmon', '유라몬': 'yuramon', '에렉몬': 'elecmon', '쉬라몬': 'gomamon', '플롯트몬': 'plotmon', '가트몬': 'tailmon', '피요몬': 'piyomon', '텐타몬': 'tentomon', '팔몬': 'palmon', '원뿔몬': 'ikkakumon', '캅테리몬': 'kabuterimon', '버드라몬': 'birdramon', '니드몬': 'togemon', '레오몬': 'leomon', '두리몬': 'drimogemon', '블랙가트몬': 'blacktailmon', '눈사람몬': 'yukidarumon', '메탈가루몬(흑)': 'metalgarurumon_black', '워가루몬(흑)': 'weregarurumon_black', '나이트몬': 'knightmon', '아이스레오몬': 'iceleomon', '맘몬': 'mammothmon', '도베르몬': 'dobermon', '가루몬(흑)': 'garurumon_black', '에테몬': 'etemon', '킹에테몬': 'kingetemon', '메탈에테몬': 'metaletemon', '헤라클레스캅테리몬': 'herculeskabuterimon', '홀리엔젤몬': 'holyangemon', '세라피몬': 'seraphimon', '오파니몬': 'ophanimon', '엔젤우몬': 'angewomon',
+    '오메가몬 Alter-S': 'omegamon_alter_s', '오메가몬 즈왈트': 'omegamon_zwart', '아트라캅테리몬': 'atlurkabuterimon_red', '격투레오몬': 'grappleomon', '반쵸레오몬': 'bancholeomon', '안드로몬': 'andromon', '하이안드로몬': 'hiandromon', '쥬드몬': 'zudomon', '케르베로스몬': 'cerberumon', '아누비스몬': 'anubimon', '바이킹몬': 'vikemon', '릴리몬': 'lilimon', '로제몬': 'rosemon', '플루토몬': 'plutomon', '가루다몬': 'garudamon', '유니몬': 'unimon', '샤벨레오몬': 'saberleomon', '프레시오몬': 'plesiomon', '모야몬': 'mojyamon', '펌프몬': 'pumpmon', '프린스콩알몬': 'princemamemon', '지지몬': 'jijimon', '위자몬': 'wizarmon', '켄터스몬': 'centarumon', '홀리드라몬': 'holydramon', '기가시드라몬': 'gigaseadramon', '피닉스몬': 'hououmon', '스카몬': 'sukamon', '케루비몬(선)': 'cherubimon_virtue', '크레스가루몬': 'cresgarurumon', '오메가몬': 'omegamon', '야옹몬': 'nyaromon', '둥실몬': 'pukamon', '어니몬': 'pyocomon', '모티몬': 'mochimon', '시드몬': 'tanemon', '하얀몬': 'yukimibotamon', '피치몬': 'pichimon', '새싹몬': 'nyokimon', '뽀글몬': 'bubbmon', '유라몬': 'yuramon', '에렉몬': 'elecmon', '쉬라몬': 'gomamon', '플롯트몬': 'plotmon', '가트몬': 'tailmon', '피요몬': 'piyomon', '텐타몬': 'tentomon', '팔몬': 'palmon', '원뿔몬': 'ikkakumon', '캅테리몬': 'kabuterimon', '버드라몬': 'birdramon', '니드몬': 'togemon', '레오몬': 'leomon', '두리몬': 'drimogemon', '블랙가트몬': 'blacktailmon', '눈사람몬': 'yukidarumon', '메탈가루몬(흑)': 'metalgarurumon_black', '워가루몬(흑)': 'weregarurumon_black', '나이트몬': 'knightmon', '아이스레오몬': 'iceleomon', '맘몬': 'mammothmon', '도베르몬': 'dobermon', '가루몬(흑)': 'garurumon_black', '에테몬': 'etemon', '킹에테몬': 'kingetemon', '메탈에테몬': 'metaletemon', '헤라클레스캅테리몬': 'herculeskabuterimon', '홀리엔젤몬': 'holyangemon', '세라피몬': 'seraphimon', '오파니몬': 'ophanimon', '엔젤우몬': 'angewomon',
 }
 
 # 개편안 v2.8 2~5장 (v2.8: 어드벤처 피요몬·텐타몬·팔몬 계열 추가): 출발 -> [대표, 기타...]
@@ -30,8 +30,8 @@ EVO = [
         '아구몬': '그레이몬 티라노몬 메라몬 모노크로몬 에어드라몬 워매몬',
         '베타몬': '시드라몬 데블몬 시라몬 터스크몬 에어드라몬 워매몬',
         '파피몬': '가루몬 그레이몬 레오몬 엔젤몬 가트몬 원뿔몬 눈사람몬 두리몬 캅테리몬 워매몬',
-        '에렉몬': '레오몬 가루몬 가루몬(흑) 버드라몬 스카몬 켄타스몬',
-        '파닥몬': '엔젤몬 데블몬 가루몬 가트몬 블랙가트몬 유니몬 두리몬 위자몬 켄타스몬 버드라몬 워매몬',
+        '에렉몬': '레오몬 가루몬 가루몬(흑) 버드라몬 스카몬 켄터스몬',
+        '파닥몬': '엔젤몬 데블몬 가루몬 가트몬 블랙가트몬 유니몬 두리몬 위자몬 켄터스몬 버드라몬 워매몬',
         '플롯트몬': '가트몬 블랙가트몬 원뿔몬 유니몬 두리몬 도베르몬 위자몬 스카몬',
         '쉬라몬': '원뿔몬 시드라몬 레오몬 눈사람몬 모야몬 워매몬',
         '피요몬': '버드라몬 에어드라몬 레오몬 모노크로몬 유니몬 캅테리몬 워매몬',
@@ -49,7 +49,7 @@ EVO = [
         '원뿔몬': '쥬드몬 메가시드라몬', '눈사람몬': '맘몬 메탈콩알몬 퍼펫몬', '스카몬': '에테몬 콩알몬',
         '유니몬': '맘몬 홀리엔젤몬', '두리몬': '안드로몬 콩알몬', '도베르몬': '케르베로스몬', '모야몬': '퍼펫몬 맘몬',
         '모노크로몬': '트리케라몬 메탈콩알몬 메탈티라노몬', '터스크몬': '메가드라몬 트리케라몬 메탈티라노몬',
-        '켄타스몬': '나이트몬 안드로몬', '위자몬': '펌프몬 묘티스몬 데드메라몬', '시라몬': '메가시드라몬 쥬드몬',
+        '켄터스몬': '나이트몬 안드로몬', '위자몬': '펌프몬 묘티스몬 데드메라몬', '시라몬': '메가시드라몬 쥬드몬',
         '버드라몬': '가루다몬 메가드라몬 스컬그레이몬 데드메라몬',
         '캅테리몬': '아트라캅테리몬 스컬그레이몬 엔젤우몬 안드로몬',
         '니드몬': '릴리몬 펌프몬 가루다몬 레이디데블몬'}),
@@ -58,12 +58,12 @@ EVO = [
         '스컬그레이몬': '블랙워그레이몬 스컬맘몬', '메가드라몬': '파워드라몬 블리츠그레이몬', '메탈티라노몬': '파워드라몬',
         '콩알몬': '반쵸콩알몬 프린스콩알몬', '메가시드라몬': '메탈시드라몬 기가시드라몬', '퍼펫몬': '신퍼펫몬 지지몬',
         '워가루몬': '메탈가루몬 크레스가루몬', '워가루몬(흑)': '메탈가루몬(흑) 크레스가루몬',
-        '격투레오몬': '반쵸레오몬 샤벨레오몬', '아이스레오몬': '샤벨레오몬 바이킹몬', '홀리엔젤몬': '세라피몬 케루비몬(선) 페닉스몬',
+        '격투레오몬': '반쵸레오몬 샤벨레오몬', '아이스레오몬': '샤벨레오몬 바이킹몬', '홀리엔젤몬': '세라피몬 케루비몬(선) 피닉스몬',
         '엔젤우몬': '오파니몬 홀리드라몬', '레이디데블몬': '리리스몬 마왕몬 로제몬', '묘티스몬': '베놈묘티스몬 마왕몬',
         '쥬드몬': '바이킹몬 프레시오몬', '맘몬': '스컬맘몬 바이킹몬', '에테몬': '메탈에테몬 킹에테몬',
         '케르베로스몬': '아누비스몬 플루토몬', '안드로몬': '하이안드로몬 볼트몬', '메탈콩알몬': '메탈가루몬',
         '트리케라몬': '워그레이몬 파워드라몬 헤라클레스캅테리몬', '데드메라몬': '볼트몬', '나이트몬': '샤벨레오몬', '펌프몬': '볼트몬 로제몬',
-        '가루다몬': '페닉스몬 아누비스몬', '아트라캅테리몬': '헤라클레스캅테리몬 홀리드라몬', '릴리몬': '로제몬 홀리드라몬'}),
+        '가루다몬': '피닉스몬 아누비스몬', '아트라캅테리몬': '헤라클레스캅테리몬 홀리드라몬', '릴리몬': '로제몬 홀리드라몬'}),
 ]
 JOGRESS = [('워그레이몬', '메탈가루몬', '오메가몬', '궁극체'), ('블리츠그레이몬', '크레스가루몬', '오메가몬 Alter-S', '궁극체'),
            ('블랙워그레이몬', '메탈가루몬(흑)', '오메가몬 즈왈트', '궁극체'), ('엔젤우몬', '레이디데블몬', '마스테몬', '완전체')]
