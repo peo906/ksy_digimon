@@ -199,6 +199,17 @@ startMobileInspector();
 const GITHUB_SOURCE = Object.freeze({
   repo: 'peo906/ksy_digimon', branch: 'main', folder: '진화표_작업/그림', interval: 5 * 60 * 1000
 });
+// 한국어 이름이 바뀐 종: 예전 이름으로 배포된 사이트도 새 파일 이름의 그림을 찾도록 서로 연결한다.
+const NAME_ALIASES = Object.freeze({'페닉스몬': '피닉스몬', '켄타스몬': '켄터스몬'});
+function nameCandidates(name) {
+  const n = name.normalize('NFC');
+  const out = [n];
+  for (const [oldName, newName] of Object.entries(NAME_ALIASES)) {
+    if (n === oldName) out.push(newName);
+    if (n === newName) out.push(oldName);
+  }
+  return out;
+}
 const githubSync = {busy: false, commit: null, checked: null, attempted: 0, retryAt: 0};
 
 function githubImageUpdates(files, commit, nodes) {
@@ -226,7 +237,7 @@ function githubImageUpdates(files, commit, nodes) {
     images.set(name, entry);
   }
   return nodes.map(n => {
-    const entry = images.get(n.name.normalize('NFC')) || {image: null, image2: null};
+    const entry = nameCandidates(n.name).map(c => images.get(c)).find(Boolean) || {image: null, image2: null};
     return {id: n.id, ready: !!entry.image, image: entry.image, image2: entry.image2};
   });
 }
