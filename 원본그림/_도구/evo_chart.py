@@ -10,7 +10,7 @@ HAVE = {
     '그레이몬': 'greymon', '데블몬': 'devimon', '에어드라몬': 'airdramon', '티라노몬': 'tyrannomon',
     '메라몬': 'meramon', '시드라몬': 'seadramon', '워매몬': 'numemon', '가루몬': 'garurumon', '엔젤몬': 'angemon',
     '모노크로몬': 'monochromon', '터스크몬': 'tuskmon', '시라몬': 'coelamon',
-    '메탈그레이몬': 'metalgreymon', '메탈그레이몬(청)': 'metalgreymon_blue', '스컬그레이몬': 'skullgreymon',
+    '메탈그레이몬': 'metalgreymon', '메탈그레이몬(청)': 'metalgreymon_blue', '스컬그레이몬': 'skullgreymon', '마스테몬': 'mastemon',
     '콩알몬': 'mamemon', '퍼펫몬': 'monzaemon', '워가루몬': 'weregarurumon', '메가드라몬': 'megadramon',
     '메가시드라몬': 'megaseadramon', '메탈티라노몬': 'metaltyrannomon', '트리케라몬': 'triceramon',
     '묘티스몬': 'vamdemon', '레이디데블몬': 'ladydevimon', '데드메라몬': 'deathmeramon', '메탈콩알몬': 'metalmamemon',
